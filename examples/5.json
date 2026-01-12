@@ -1,0 +1,52 @@
+{
+  "gates": [
+    {
+      "id": "gate_0",
+      "type": "INPUT",
+      "name": "INPUT_1",
+      "x": 50,
+      "y": 150,
+      "value": false
+    },
+    {
+      "id": "gate_1",
+      "type": "INPUT",
+      "name": "INPUT_2",
+      "x": 50,
+      "y": 250,
+      "value": false
+    },
+    {
+      "id": "gate_2",
+      "type": "AND",
+      "name": "AND_1",
+      "x": 200,
+      "y": 180
+    },
+    {
+      "id": "gate_3",
+      "type": "OUTPUT",
+      "name": "OUTPUT_1",
+      "x": 350,
+      "y": 180
+    }
+  ],
+  "connections": [
+    {
+      "from": "gate_0",
+      "to": "gate_2",
+      "to_input": 0
+    },
+    {
+      "from": "gate_1",
+      "to": "gate_2",
+      "to_input": 1
+    },
+    {
+      "from": "gate_2",
+      "to": "gate_3",
+      "to_input": 0
+    }
+  ]
+}
+

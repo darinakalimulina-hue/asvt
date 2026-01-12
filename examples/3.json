@@ -1,0 +1,81 @@
+{
+  "gates": [
+    {
+      "id": "gate_0",
+      "type": "INPUT",
+      "name": "INPUT_1",
+      "x": 50,
+      "y": 100,
+      "value": false
+    },
+    {
+      "id": "gate_1",
+      "type": "INPUT",
+      "name": "INPUT_2",
+      "x": 50,
+      "y": 200,
+      "value": false
+    },
+    {
+      "id": "gate_2",
+      "type": "XOR",
+      "name": "XOR_1",
+      "x": 200,
+      "y": 120
+    },
+    {
+      "id": "gate_3",
+      "type": "AND",
+      "name": "AND_1",
+      "x": 200,
+      "y": 220
+    },
+    {
+      "id": "gate_4",
+      "type": "OUTPUT",
+      "name": "OUTPUT_1",
+      "x": 400,
+      "y": 120
+    },
+    {
+      "id": "gate_5",
+      "type": "OUTPUT",
+      "name": "OUTPUT_2",
+      "x": 400,
+      "y": 220
+    }
+  ],
+  "connections": [
+    {
+      "from": "gate_0",
+      "to": "gate_2",
+      "to_input": 0
+    },
+    {
+      "from": "gate_1",
+      "to": "gate_2",
+      "to_input": 1
+    },
+    {
+      "from": "gate_0",
+      "to": "gate_3",
+      "to_input": 0
+    },
+    {
+      "from": "gate_1",
+      "to": "gate_3",
+      "to_input": 1
+    },
+    {
+      "from": "gate_2",
+      "to": "gate_4",
+      "to_input": 0
+    },
+    {
+      "from": "gate_3",
+      "to": "gate_5",
+      "to_input": 0
+    }
+  ]
+}
+

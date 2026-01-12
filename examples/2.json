@@ -1,0 +1,140 @@
+{
+  "gates": [
+    {
+      "id": "gate_0",
+      "type": "INPUT",
+      "name": "A",
+      "x": 30,
+      "y": 80,
+      "value": false
+    },
+    {
+      "id": "gate_1",
+      "type": "INPUT",
+      "name": "B",
+      "x": 30,
+      "y": 160,
+      "value": false
+    },
+    {
+      "id": "gate_2",
+      "type": "INPUT",
+      "name": "Cin",
+      "x": 30,
+      "y": 240,
+      "value": false
+    },
+    {
+      "id": "gate_3",
+      "type": "XOR",
+      "name": "XOR_1",
+      "x": 150,
+      "y": 100
+    },
+    {
+      "id": "gate_4",
+      "type": "XOR",
+      "name": "XOR_2",
+      "x": 300,
+      "y": 140
+    },
+    {
+      "id": "gate_5",
+      "type": "AND",
+      "name": "AND_1",
+      "x": 150,
+      "y": 200
+    },
+    {
+      "id": "gate_6",
+      "type": "AND",
+      "name": "AND_2",
+      "x": 300,
+      "y": 240
+    },
+    {
+      "id": "gate_7",
+      "type": "OR",
+      "name": "OR_1",
+      "x": 450,
+      "y": 220
+    },
+    {
+      "id": "gate_8",
+      "type": "OUTPUT",
+      "name": "Sum",
+      "x": 500,
+      "y": 140
+    },
+    {
+      "id": "gate_9",
+      "type": "OUTPUT",
+      "name": "Cout",
+      "x": 500,
+      "y": 220
+    }
+  ],
+  "connections": [
+    {
+      "from": "gate_0",
+      "to": "gate_3",
+      "to_input": 0
+    },
+    {
+      "from": "gate_1",
+      "to": "gate_3",
+      "to_input": 1
+    },
+    {
+      "from": "gate_3",
+      "to": "gate_4",
+      "to_input": 0
+    },
+    {
+      "from": "gate_2",
+      "to": "gate_4",
+      "to_input": 1
+    },
+    {
+      "from": "gate_0",
+      "to": "gate_5",
+      "to_input": 0
+    },
+    {
+      "from": "gate_1",
+      "to": "gate_5",
+      "to_input": 1
+    },
+    {
+      "from": "gate_3",
+      "to": "gate_6",
+      "to_input": 0
+    },
+    {
+      "from": "gate_2",
+      "to": "gate_6",
+      "to_input": 1
+    },
+    {
+      "from": "gate_5",
+      "to": "gate_7",
+      "to_input": 0
+    },
+    {
+      "from": "gate_6",
+      "to": "gate_7",
+      "to_input": 1
+    },
+    {
+      "from": "gate_4",
+      "to": "gate_8",
+      "to_input": 0
+    },
+    {
+      "from": "gate_7",
+      "to": "gate_9",
+      "to_input": 0
+    }
+  ]
+}
+
